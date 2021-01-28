@@ -22,10 +22,6 @@ class MegaGreeter
     end
   end
 
-  def new_method
-    puts "new method 1"
-  end
-
   # second new method
   def second_method
     puts "second method 2"
