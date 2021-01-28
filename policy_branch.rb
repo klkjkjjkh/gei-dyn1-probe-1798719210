@@ -26,6 +26,11 @@ class MegaGreeter
     puts "new method 1"
   end
 
+  # second new method
+  def second_method
+    puts "second method 2"
+  end
+
   # Say bye to everybody
   def say_bye
     if @names.nil?
