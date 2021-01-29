@@ -21,16 +21,4 @@ class MegaGreeter
       puts "Hello #{@names}!"
     end
   end
-
-  # Say bye to everybody
-  def say_bye
-    if @names.nil?
-      puts "..."
-    elsif @names.respond_to?("join")
-      # Join the list elements with commas
-      puts "Goodbye #{@names.join(", ")}.  Come back soon!"
-    else
-      puts "Goodbye #{@names}.  Come back soon!"
-    end
-  end
 end
